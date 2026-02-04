@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sudoku Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Invalid/ success message pops here at the TOP -->
+    <div id="notification" class="notification"></div>
+
+    <h1>Sudoku</h1>
+
+    <div id="sudoku-grid"></div>
+
+    <div class="controls">
+      <button id="check-btn">Check Solution</button>
+      <button id="reset-btn">New Game / Reset</button>
+    </div>
+
+    <div class="status">
+      <div id="timer">Time: 00:00</div>
+    </div>
+  </div>
+
+  <!-- Script at the bottom to ensure DOM is loaded -->
+  <script src="script.js"></script>
+</body>
+</html>
